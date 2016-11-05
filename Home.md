@@ -7,3 +7,5 @@
 [3.Message pop up2](https://github.com/SoLove074/Pop-up-jQuery/wiki/Message-pop-up2)
 
 [4.Picture pop up](https://github.com/SoLove074/Pop-up-jQuery/wiki/Picture-pop-up)
+
+[5.Picture pop up2](https://github.com/SoLove074/Pop-up-jQuery/wiki/Picture-pop-up2)
